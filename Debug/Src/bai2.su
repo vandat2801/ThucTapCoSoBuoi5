@@ -1,0 +1,9 @@
+core_cm4.h:1629:22:NVIC_SetPriority	16	static
+core_cm4.h:1760:26:SysTick_Config	16	static
+bai2.c:52:6:SysTick_Handler	4	static
+bai2.c:58:6:EXTI3_IRQHandler	8	static
+bai2.c:70:5:main	8	static
+bai2.c:94:13:Led_Init	16	static
+bai2.c:107:13:Interrupt_Init	32	static
+bai2.c:133:13:delay_ms	24	static
+bai2.c:139:13:LedControl_Status	16	static
